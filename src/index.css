@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #aa3bff;
+  --secondary: #ff3b7c;
+  --bg-color: #111827; /* dark mode by default */
+  --text-color: #f9fafb;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Inter', system-ui, sans-serif;
+}
